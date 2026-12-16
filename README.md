@@ -1,7 +1,9 @@
 # SIM-UOW-CS
 SIM UOW computer science cybersecurity + digital systems security
 
-> Please contribute to this repo! I actively review pull requests
+> I noticed this repo has been gaining traction and apparently it has helped many. I’m glad this turned out to be useful. all I ask for in return is:
+> contribute back to this repo. Send in a pull request
+> help me take down the FYP assessor named premarajan. totally does not help students achieve the goals of FYP and he’s not even a teacher or an IT professional. Share your story of how useless he was to you. Make it publicly known
 
 
 * 3 months = 1 sem
